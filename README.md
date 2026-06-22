@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Hi, I Chainbreaker👋</h1>
 
-<!--
-**ChainbreakerOfficial/ChainbreakerOfficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  I am developing indie games with Unity 6.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎮 About Me
+
+- 🛠 Developing games with **Unity 6 (URP)**
+- 🌐 Multiplayer using **Unity Netcode for GameObjects (NGO)**
+- 💻 Programming primarily in **C#**
+- ⚡ Interested in gameplay programming, networking and performance optimization
+- 📚 Always learning new technologies and improving code quality
+
+---
+
+## 🚀 Current Project
+
+Dudel - Multiplayer Casual&Adventure Game
+
+---
+
+## 🧰 Tech Stack
+
+### Engine
+- Unity 6
+- Universal Render Pipeline (URP)
+
+### Programming
+- C#
+- Object-Oriented Programming
+
+### Multiplayer
+- Unity Netcode for GameObjects
+- Unity Transport
+
+### Tools
+- Git
+- GitHub
+- Visual Studio
+- Blender
+
+---
+
+## 📈 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/ChainbreakerOfficial
+
+---
+
+<p align="center">
+Thanks for visiting my profile!
+</p>
